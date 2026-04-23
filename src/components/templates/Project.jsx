@@ -92,7 +92,7 @@ export const Project = ({ title, image = null, video = null, body, github = null
 											}
 											variant={isActive ? "small" : "secondary-small"}
 										/> :
-										<span className="font-[400] text-[10px] opacity-70">La interfaz es completamente personalizable 🖌️</span>
+										<span className="font-[400] text-[10px] opacity-70">{t("helios_interface_hint")}</span>
 								})}
 							</div>
 							:

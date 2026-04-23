@@ -9,44 +9,41 @@ export const HeliosScenarios = () => {
 	return [
 		{
 			index: 0,
-			title: "Apartado gerente",
-			subtitle: "Dashboard para poder gestionar la tienda, sus centros, los entrenadores y los clientes, accesible tanto desde la aplicación como la página web. Además, incluye la gestión directa con la plataforma Verifactu.",
+			title: t("helios_scenario_manager"),
+			subtitle: t("helios_scenario_manager_subtitle"),
 			features: [
 				{
-					name: "Inteligencia Artificial",
-					description: "El dashboard está potenciado con inteligencia artificial que te ayuda a crear notificaciones adaptadas, gestionar nuevas ofertas y realizar análisis de los datos de tu negocio.",
+					name: t("helios_feature_ai"),
+					description: t("helios_feature_ai_desc"),
 					imageKey: HELIOS_AI,
 					className: "lg:row-start-1 lg:row-end-4 lg:col-start-2 lg:col-end-3",
 				},
 				{
-					name: "Análisis de datos",
-					description: "Con un solo clic, obtén informes detallados sobre el rendimiento de tu negocio, las tendencias de los clientes y las áreas de mejora.",
+					name: t("helios_feature_analytics"),
+					description: t("helios_feature_analytics_desc"),
 					imageKey: HELIOS_ANALYTICS,
 					className: "lg:col-start-1 lg:col-end-2 lg:row-start-1 lg:row-end-3",
 				},
 				{
-					name: "Integración con Verifactu",
-					description: "Conectado a un servidor propio que se comunica con la Agencia Tributaria, Helios está actualizado a los últimos estándares de facturación electrónica.",
+					name: t("helios_feature_verifactu"),
+					description: t("helios_feature_verifactu_desc"),
 					img: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Agencia_Tributaria.svg",
 					className: "lg:col-start-1 lg:col-end-2 lg:row-start-3 lg:row-end-4",
 				},
 				{
-					name: "Tienda integrada",
-					description: "Crea nuevos productos fácilmente, visualiza las ventas y gestiona el stock de cada centro internamente en la misma aplicación.",
+					name: t("helios_feature_shop"),
+					description: t("helios_feature_shop_desc"),
 					imageKey: HELIOS_SHOP,
 					className: "lg:col-start-3 lg:col-end-3 lg:row-start-1 lg:row-end-2",
 				},
 				{
-					name: "Control del sistema",
-					description: "Con Helios podrás tener al alcance de tu mano toda la información de tu negocio",
+					name: t("helios_feature_system"),
+					description: t("helios_feature_system_desc"),
 					advancedDescription:
 						<div className="flex flex-col gap-2 px-4">
-							<p>Con Helios podrás tener al alcance de tu mano toda la información de tu negocio, con las principales funcionalidades de:</p>
+							<p>{t("helios_feature_system_desc")}</p>
 							<ul className="list-disc list-inside text-start px-4">
-								<li>Ver y generar facturas.</li>
-								<li>Enviar notificaciones a los usuarios (Push notifications).</li>
-								<li>Cambiar tarifas, horarios y días festivos.</li>
-								<li>Visualizar un calendario con las reservas.</li>
+								<li>{t("helios_feature_system_list")}</li>
 							</ul>
 						</div>,
 					imageKey: HELIOS_CALENDAR,
@@ -68,30 +65,30 @@ export const HeliosScenarios = () => {
 		},
 		{
 			index: 1,
-			title: "Apartado entrenador",
-			subtitle: "Aplicación multiplataforma que permite al entrenador realizar gestiones en los miembros de manera rapida y visual.",
+			title: t("helios_scenario_trainer"),
+			subtitle: t("helios_scenario_trainer_subtitle"),
 			features: [
 				{
-					name: "Listado y gestión de miembros",
-					description: "El entrenador puede ver y gestionar rápidamente los miembros asignados a su centro, incluyendo detalles como adquisición de bonos, creación de facturas, compartir bonos y notas personalizadas.",
+					name: t("helios_feature_members"),
+					description: t("helios_feature_members_desc"),
 					imageKey: HELIOS_LEADER_MEMBERS,
 					className: "lg:row-start-2 lg:row-end-4 lg:col-start-2 lg:col-end-4",
 				},
 				{
-					name: "Análisis de rendimiento",
-					description: "Con un solo clic, obtén informes detallados sobre el rendimiento de tu negocio, las tendencias de los clientes y las áreas de mejora.",
+					name: t("helios_feature_performance"),
+					description: t("helios_feature_performance_desc"),
 					imageKey: HELIOS_LEADER_HOME,
 					className: "lg:col-start-1 lg:col-end-2 lg:row-start-1 lg:row-end-3",
 				},
 				{
-					name: "Control de asistencia",
-					description: "Permite llevar un control detallado de las asistencias de los miembros a las sesiones, facilitando la gestión y el seguimiento del progreso de cada cliente.",
+					name: t("helios_feature_attendance"),
+					description: t("helios_feature_attendance_desc"),
 					imageKey: HELIOS_LEADER_ATTENDANCES,
 					className: "lg:col-start-1 lg:col-end-2 lg:row-start-3 lg:row-end-4",
 				},
 				{
-					name: "Tienda integrada",
-					description: "Añade productos fácilmente a los miembros, visualiza y cambia el estado de las últimas ventas.",
+					name: t("helios_feature_trainer_shop"),
+					description: t("helios_feature_trainer_shop_desc"),
 					imageKey: HELIOS_LEADER_SHOP,
 					className: "lg:col-start-2 lg:col-end-4 lg:row-start-1 lg:row-end-2",
 				}
@@ -107,36 +104,36 @@ export const HeliosScenarios = () => {
 		},
 		{
 			index: 2,
-			title: "Apartado miembro",
-			subtitle: "Aplicación multiplataforma que permite a los miembros gestionar su cuenta, sus facturas, sus reservas, sus bonos y sus familiares.",
+			title: t("helios_scenario_member"),
+			subtitle: t("helios_scenario_member_subtitle"),
 			features: [
 				{
-					name: "Gestión de facturas y notificaciones internas",
-					description: "El miembro puede ver y gestionar rápidamente sus facturas, así como recibir notificaciones importantes relacionadas con su cuenta, ofertas y actividades mediante Push Notifications.",
+					name: t("helios_feature_invoices"),
+					description: t("helios_feature_invoices_desc"),
 					imageKey: HELIOS_MEMBER_ADDITIONAL,
 					className: "lg:row-start-1 lg:row-end-2 lg:col-start-3 lg:col-end-3",
 				},
 				{
-					name: "Reserva y agenda de sesiones",
-					description: "El miembro puede gestionar sus reservas y sesiones de manera eficiente, con acceso a un calendario que muestra todas sus actividades programadas. Además, Helios admite la reserva de multiples sesiones al mismo tiempo.",
+					name: t("helios_feature_bookings"),
+					description: t("helios_feature_bookings_desc"),
 					imageKey: HELIOS_MEMBER_RESERVATIONS,
 					className: "lg:row-start-1 lg:row-end-4 lg:col-start-1 lg:col-end-2 lg:col-start-1 lg:col-end-2 lg:row-start-1 lg:row-end-3",
 				},
 				{
-					name: "Soporte multicuenta para familiares",
-					description: "El miembro puede gestionar múltiples cuentas para sus familiares, facilitando la administración de reservas, bonos y facturas de cada familiar desde una única cuenta principal.",
+					name: t("helios_feature_family"),
+					description: t("helios_feature_family_desc"),
 					imageKey: HELIOS_MEMBER_ACCOUNTS,
 					className: "lg:col-start-3 lg:col-end-3 lg:row-start-3 lg:row-end-3",
 				},
 				{
-					name: "Tienda integrada",
-					description: "Con una interfaz intuitiva, el miembro puede ver y adquirir los productos disponibles para la compra, así como ver sus compras anteriores.",
+					name: t("helios_feature_member_shop"),
+					description: t("helios_feature_member_shop_desc"),
 					imageKey: HELIOS_MEMBER_SHOP,
 					className: "lg:col-start-3 lg:col-end-3 lg:row-start-2 lg:row-end-2",
 				},
 				{
-					name: "Adquisición y gestión de bonos",
-					description: "El miembro podrá adquirir y ampliar nuevos bonos y sesiones de cualquier tipo de actividad, sin importar el tipo de negocio.",
+					name: t("helios_feature_packages"),
+					description: t("helios_feature_packages_desc"),
 					imageKey: HELIOS_MEMBER_MEMBERSHIPS,
 					className: "lg:row-start-1 lg:row-end-4 lg:col-start-2 lg:col-end-3",
 				}],

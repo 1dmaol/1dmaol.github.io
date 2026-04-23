@@ -5,12 +5,39 @@ import articlesData from '../data/articles/articles.json'
 import { FiEdit2, FiSave, FiDownload, FiX, FiPlus, FiTrash2, FiArrowLeft, FiEye, FiCode, FiImage } from 'react-icons/fi'
 
 const TOPICS = [
-	{ id: 'introduction', en: 'Introduction', es: 'Introducción', vl: 'Introducció' },
-	{ id: 'programming', en: 'Programming', es: 'Programación', vl: 'Programació' },
-	{ id: 'architecture', en: 'Architecture', es: 'Arquitectura', vl: 'Arquitectura' },
-	{ id: 'ai', en: 'AI', es: 'IA', vl: 'IA' },
-	{ id: 'career', en: 'Career', es: 'Carrera', vl: 'Carrera' }
+    { id: 'introduction', en: 'Introduction', es: 'Introducción', vl: 'Introducció' },
+    { id: 'programming', en: 'Programming', es: 'Programación', vl: 'Programació' },
+    { id: 'architecture', en: 'Architecture', es: 'Arquitectura', vl: 'Arquitectura' },
+    { id: 'ai', en: 'AI', es: 'IA', vl: 'IA' },
+    { id: 'career', en: 'Career', es: 'Carrera', vl: 'Carrera' }
 ]
+
+const TopicSelect = ({ value, onChange }) => {
+    const [customValue, setCustomValue] = useState(TOPICS.find(t => t.id === value) ? '' : value)
+    const [isCustom, setIsCustom] = useState(!TOPICS.find(t => t.id === value))
+
+    return (
+        <div className="relative">
+            <input
+                type="text"
+                list="topics-list"
+                value={isCustom ? customValue : value}
+                onChange={(e) => {
+                    onChange(e.target.value)
+                    setCustomValue(e.target.value)
+                }}
+                onFocus={() => setIsCustom(!TOPICS.find(t => t.id === value))}
+                className="w-full px-3 py-2 bg-gray-50 dark:bg-gray-900 rounded-lg text-gray-800 dark:text-gray-100"
+                placeholder="Select or type a topic..."
+            />
+            <datalist id="topics-list">
+                {TOPICS.map(topic => (
+                    <option key={topic.id} value={topic.id} />
+                ))}
+            </datalist>
+        </div>
+    )
+}
 
 const LANGUAGES = [
 	{ id: 'en', name: 'English', flag: '🇬🇧' },
@@ -179,15 +206,19 @@ const ArticleEditor = ({ article, lang, onSave, onDelete, onCancel }) => {
 							</div>
 							<div>
 								<label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Topic</label>
-								<select
+								<input
+									type="text"
+									list="topics-list"
 									value={editedArticle.topic}
 									onChange={(e) => handleChange('topic', e.target.value)}
 									className="w-full px-3 py-2 bg-gray-50 dark:bg-gray-900 rounded-lg text-gray-800 dark:text-gray-100"
-								>
+									placeholder="Select or type a topic..."
+								/>
+								<datalist id="topics-list">
 									{TOPICS.map(topic => (
-										<option key={topic.id} value={topic.id}>{getTopicLabel(topic.id)}</option>
+										<option key={topic.id} value={topic.id} />
 									))}
-								</select>
+								</datalist>
 							</div>
 						</div>
 
@@ -369,15 +400,19 @@ const ArticleEditorNew = ({ onSave, onCancel }) => {
 					</div>
 					<div>
 						<label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Topic</label>
-						<select
+						<input
+							type="text"
+							list="topics-list"
 							value={newArticle.topic}
 							onChange={(e) => setNewArticle(prev => ({ ...prev, topic: e.target.value }))}
 							className="w-full px-3 py-2 bg-gray-50 dark:bg-gray-900 rounded-lg text-gray-800 dark:text-gray-100"
-						>
+							placeholder="Select or type a topic..."
+						/>
+						<datalist id="topics-list">
 							{TOPICS.map(topic => (
-								<option key={topic.id} value={topic.id}>{topic.en}</option>
+								<option key={topic.id} value={topic.id} />
 							))}
-						</select>
+						</datalist>
 					</div>
 					<div>
 						<label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Image URL</label>

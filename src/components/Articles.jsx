@@ -270,7 +270,7 @@ const ArticleContent = ({ article, lang, onBack }) => {
                 </header>
 
                 <div className="px-8 pb-8">
-                    <div className="prose dark:prose-invert max-w-none text-lg leading-relaxed">
+                    <div className="text-left">
                         {renderContent(article.content[lang], lang)}
                     </div>
                 </div>

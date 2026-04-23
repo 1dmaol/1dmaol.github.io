@@ -45,7 +45,7 @@ const ProjectDetails = ({ title, image = null, video = null, body, github = null
 					/>
 
 					<p className="font-[500] text-md md:text-md opacity-70">
-						Selecciona un tema para ver más información sobre el proyecto
+						{t('select_theme')}
 					</p>
 
 					<ScenariosSelector scenarios={scenarios} handleScenary={handleScenary} option={option} />
@@ -180,13 +180,14 @@ const TagStack = ({ stack = [], highlightedStack = [] }) => {
 }
 
 const ScenariosSelector = ({ scenarios = [], handleScenary = () => { }, option }) => {
+	const { t } = useTranslation()
 	const { feature: selected, setFeature: setSelected } = useContext(ProjectContext)
 
 	return <div className="flex gap-2 flex-wrap justify-center">
 		{
 			selected ?
 				<Button
-					title="Volver"
+					title={t('back')}
 					onClick={() => setSelected(null)}
 					variant="primary"
 				/> :
