@@ -69,6 +69,11 @@ export const enTranslation = {
         fav: "Favorites",
         cookie_consent: "This website uses cookies to improve your experience. By continuing to browse, you accept the use of cookies.",
         cookie_consent_button: "I understand",
+		articles_title: "Articles",
+		articles_subtitle: "Thoughts, tutorials and insights on technology",
+		articles_all: "All",
+		articles_empty: "No articles found for this topic",
+		article_back: "Back to articles",
 		contact: "📧 Send me an email",
 		contact_subject: "Contact from portfolio",
 		contact_body: "Hello Marc,%0A%0AI would like to get in touch with you.%0A%0A%0A%0ABest regards,%0A%0A[Your name]"

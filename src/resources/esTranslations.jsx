@@ -68,6 +68,11 @@ export const esTranslation = {
         fav: "Favoritos",
         cookie_consent: "Este sitio utiliza cookies para mejorar la experiencia de usuario. Al continuar navegando, aceptas el uso de cookies.",
         cookie_consent_button: "Aceptar",
+		articles_title: "Artículos",
+		articles_subtitle: "Pensamientos, tutoriales e información sobre tecnología",
+		articles_all: "Todos",
+		articles_empty: "No se encontraron artículos para este tema",
+		article_back: "Volver a los artículos",
 		contact: "📧 Contacta conmigo por email",
 		contact_subject: "Contacto desde el portfolio",
 		contact_body: "Hola Marc,%0A%0AMe gustaría ponerme en contacto contigo.%0A%0A%0A%0ASaludos,%0A%0A[Tu nombre]"

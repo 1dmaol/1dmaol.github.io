@@ -68,6 +68,11 @@ export const vlTranslation = {
         fav: "Favorits",
         cookie_consent: "Aquest lloc utilitza cookies per millorar l'experiencia d'usuari. Continuant a navegant, acceptes l'ús de cookies.",
         cookie_consent_button: "Accepte",
+		articles_title: "Articles",
+		articles_subtitle: "Pensaments, tutorials i informació sobre tecnologia",
+		articles_all: "Tots",
+		articles_empty: "No s'han trobat articles per a este tema",
+		article_back: "Tornar als articles",
 		contact: "📧 Contacta amb mi per email",
 		contact_subject: "Contacte desde el portfolio",
 		contact_body: "Hola Marc,%0A%0AVoldría posarme en contacte amb tu.%0A%0A%0A%0ASalutacions,%0A%0A[El teu nom]"

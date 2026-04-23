@@ -7,3 +7,4 @@ export const referenceAboutHeightRatio = (referenceAboutHeight * 100) / referenc
 export const displayHeight = document.documentElement.scrollHeight
 export const currentProjectsHeight = displayHeight * referenceProjectsHeightRatio / 100
 export const currentAboutHeight = displayHeight * referenceAboutHeightRatio / 100
+export const currentArticlesHeight = currentProjectsHeight + 500
