@@ -17,7 +17,7 @@ export const Header = ({ nightMode, onNavigate }) => {
 
             <nav className="flex flex-row gap-x-20 hidden md:flex">
                 <a className="text-xl hover:scale-110 transition cursor-pointer font-[500]" onClick={() => onNavigate('home')}>{t('projects')}</a>
-                <a className="text-xl hover:scale-110 transition cursor-pointer font-[500]" onClick={() => onNavigate('articles')}>{t('articles_title')}</a>
+                {/*<a className="text-xl hover:scale-110 transition cursor-pointer font-[500]" onClick={() => onNavigate('articles')}>{t('articles_title')}</a>*/}
                 <a className="text-xl hover:scale-110 transition cursor-pointer font-[500]" onClick={() => window.scrollTo({ top: currentAboutHeight, behavior: 'smooth' })}>{t('about')}</a>
             </nav>
 
