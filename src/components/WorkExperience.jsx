@@ -22,7 +22,7 @@ export const WorkExperience = () => {
 			title: "Indra Studios (" + t('london') + ")",
 			url: "https://indrastudios.com/",
 			position: "5️⃣",
-			role: t("subtitle"),
+			role: t("fullstack_role"),
 			description: t("we_description1"),
 			stack: [
 				{ icon: DiJava, name: "Java" },
